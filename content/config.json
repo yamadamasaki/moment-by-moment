@@ -6,6 +6,7 @@
   "blogs": [
     { "id": "conversensus", "title": "conversensus", "description": "グラフではなす" },
     { "id": "anarchitecture", "title": "anarchitecture", "description": "かたちのないかたち" },
-    { "id": "ananarchitect", "title": "an anarchitect", "description": "あるアナキテクト" }
+    { "id": "ananarchitect", "title": "an anarchitect", "description": "あるアナキテクト" },
+    { "id": "wanderlust", "title": "放浪の練習", "description": "放浪の練習" }
   ]
 }
